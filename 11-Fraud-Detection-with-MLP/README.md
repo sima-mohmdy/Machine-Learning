@@ -1,7 +1,7 @@
 # Fraud Detection with MLP
 
 ## Overview
-This project focuses on detecting payment difficulties using a Multi-Layer Perceptron (MLP) neural network on the **Home Credit Default Risk** dataset (`application_data.csv`).
+This project focuses on detecting payment difficulties using a Multi-Layer Perceptron (MLP) neural network on the **Home Credit Default Risk** dataset.
 
 ## Dataset
 - **Dataset:** `application_data.csv`
@@ -9,6 +9,8 @@ This project focuses on detecting payment difficulties using a Multi-Layer Perce
   - `0`: No payment difficulties
   - `1`: Payment difficulties
 - **Total Records:** 307,511
+
+*Note: The dataset is not included in this repository due to its large size.*
 
 ## Methodology
 1. Data preprocessing:
@@ -47,4 +49,4 @@ The model using all 244 features achieved a slightly higher F1-score and was sel
 ## Conclusion
 The final MLP model achieved a test F1-score of 0.28 and a recall of 0.54 for the positive class. This indicates that the model identified 54% of actual payment-difficulty cases, although its low precision (0.19) shows that many predicted positive cases were false positives.
 
-The comparison also showed that using all 244 features performed slightly better than using only the top 10 features. Overall, class weighting and threshold optimization helped address the class imbalance, but the model's ability to distinguish positive cases remains limited.
+The comparison showed that using all 244 features performed slightly better than using only the top 10 features. Overall, class weighting and threshold optimization helped address class imbalance, but the model's ability to distinguish positive cases remains limited.
